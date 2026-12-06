@@ -18,7 +18,7 @@ This project is a practical introduction to Laravel framework.
 ## Installation
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Hi05Mo/laravel-tp.git
 cd tp-laravel
 composer install
 ```
