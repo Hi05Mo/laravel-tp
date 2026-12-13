@@ -9,3 +9,9 @@ Route::get('/{id}', [ProduitController::class, 'show'])
 });
 
 Route::post('/', [ProduitController::class, 'store']);
+
+Route::put('/{id}', [ProduitController::class, 'update'])
+->whereNumber('id');
+
+Route::patch('/{id}', [ProduitController::class, 'update'])
+->whereNumber('id');
