@@ -27,4 +27,10 @@ $produit = $this->getById($id);
 $produit->update($dto->toArray());
 return $produit->refresh();
 }
+
+public function delete(int $id): void
+{
+$produit = $this->getById($id);
+$produit->delete();
+}
 }
